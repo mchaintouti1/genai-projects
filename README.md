@@ -65,23 +65,23 @@ To run this notebook, you need:
 This README provides an overview of the Python notebook designed to analyze a specific dataset (referenced as source 10), which appears to involve data visualization and potentially machine learning or signal processing based on the output figures.
 This notebook is a computational environment (Google Colab) used for data processing and visualization. It utilizes standard Python data science libraries to interpret datasets and present them through graphical representations.
 
-### ### Key Features
+### Key Features
 *   **Google Drive Integration:** Automatically mounts Google Drive to access external datasets and save results.
 *   **Data Visualization:** Generates high-resolution plots (1000x500) to identify trends, distributions, or signal patterns within the data.
 *   **Interactive Analysis:** Built-in support for iterative code execution and immediate feedback.
 
 ---
 
-## ## Technical Specifications
+## Technical Specifications
 
-### ### Core Model & Environment
+### Core Model & Environment
 *   **Runtime:** Python 3
 *   **Platform:** Google Colab / Jupyter Notebook
 *   **Major Dependencies:**
     *   `matplotlib`: For rendering the dual-axis and single-axis figures.
     *   `google.colab`: For drive mounting and environment management.
 ---
-### ### Prerequisites
+### Prerequisites
 To run this notebook, you will need:
 1.  A Google Account to access Colab.
 2.  The target dataset stored in your Google Drive at the specified path (or adjusted within the `drive.mount` cell).
